@@ -1,0 +1,12 @@
+'C:\Users\Elias\.solcx\solc-v0.8.39\solc.exe --version' running
+'C:\Users\Elias\.solcx\solc-v0.8.39\solc.exe contracts/DecentralizedVoting.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --allow-paths .,C:\Users\Elias\Visual Studio Code (projects)\decentralized-voting\contracts' running
+
+[stderr]
+
+Detector: timestamp
+DecentralizedVoting.currentPhase() (contracts/DecentralizedVoting.sol#81-85) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp < commitDeadline (contracts/DecentralizedVoting.sol#82)
+	- block.timestamp < revealDeadline (contracts/DecentralizedVoting.sol#83)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+contracts/DecentralizedVoting.sol analyzed (1 contracts with 102 detectors), 1 result(s) found

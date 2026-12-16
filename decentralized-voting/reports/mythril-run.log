@@ -1,0 +1,8 @@
+command: .venv-mythril\Scripts\myth.exe analyze contracts\DecentralizedVoting.sol --solv 0.8.39 -o json --execution-timeout 300 --max-depth 96 --no-onchain-data
+elapsed_seconds: 43.9
+returncode: 0
+
+stderr:
+INFO: Could not find files for the given pattern(s).
+C:\Users\Elias\Visual Studio Code (projects)\decentralized-voting\.venv-mythril\Lib\site-packages\eth\__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources

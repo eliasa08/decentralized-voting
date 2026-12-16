@@ -1,0 +1,9 @@
+# Tests (Python) + static analysis (Slither)
+pytest==9.2.0
+web3==7.16.0
+eth-tester==0.14.0b1
+py-evm==0.12.1b1
+py-solc-x==2.1.0
+eth-hash==0.8.0
+pycryptodome==3.24.1
+slither-analyzer==0.11.6
